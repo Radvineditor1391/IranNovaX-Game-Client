@@ -9,8 +9,8 @@ extern CNetGame *pNetGame;
 #include "java/jniutil.h"
 
 extern CJavaWrapper *pJavaWrapper;
-#define SRV_NAME1 " "
-#define SRV_NAME2 " "
+#define SRV_NAME1 "IranNovaX Roleplay"
+#define SRV_NAME2 "IranNovaX Roleplay"
 const char* g_szServerNames[] = {
         (SRV_NAME1),
         (SRV_NAME2)
