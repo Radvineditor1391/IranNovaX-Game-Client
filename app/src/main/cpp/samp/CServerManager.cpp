@@ -18,11 +18,11 @@ const char* g_szServerNames[] = {
 constexpr size_t MAX_SERVERS = sizeof(g_szServerNames)
         / sizeof(g_szServerNames[0]);
 
-#define IP1 "Play.Irannovax.ir:7777"
-#define IP2 "Play.Irannovax.ir:7777"
+#define IP1 "Play.Irannovax.ir"
+#define IP2 "Play.Irannovax.ir"
 const CServerInstance::CServerInstanceEncrypted g_sEncryptedAddresses[MAX_SERVERS] = {
-        CServerInstance::create((IP1), 1, 9, 7777, false),
-        CServerInstance::create((IP2), 1, 9, 7777, false)
+    CServerInstance::create((IP1), 1, 18, 7777, false),
+    CServerInstance::create((IP2), 1, 18, 7777, false)
 };
 
 int CServerInstance::iServer = -1;
