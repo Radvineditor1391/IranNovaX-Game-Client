@@ -33,7 +33,7 @@ void CServerInstance::initConnection(int id) {
 
     if(CServerInstance::iServer == -1) {
         pNetGame = new CNetGame(
-                ("127.0.0.1"),
+                ("Play.Irannovax.ir"),
                 7777,
                 pSettings->Get().szNickName,
                 pSettings->Get().szPassword);
