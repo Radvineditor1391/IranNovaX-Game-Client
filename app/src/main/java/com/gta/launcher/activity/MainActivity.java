@@ -226,13 +226,20 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void startGame() {
-        try {
-            Log.d("MainActivity", "Starting game");
-            Intent gameIntent = new Intent(MainActivity.this, SAMP.class);
-            startActivity(gameIntent);
-        } catch (Exception e) {
-            Log.e("MainActivity", "Error starting game: " + e.getMessage());
-        }
+    try {
+        Log.d("MainActivity", "Opening game downloader");
+
+        Intent intent = new Intent(
+                MainActivity.this,
+                com.rockstargames.gtasa.DownloaderActivity.class
+        );
+
+        startActivity(intent);
+
+    } catch (Exception e) {
+        Log.e("MainActivity", "Error opening downloader", e);
+        Toast.makeText(this, "خطا در اجرای دانلودر", Toast.LENGTH_LONG).show();
+    }
     }
 
     private void setupClickListeners() {
